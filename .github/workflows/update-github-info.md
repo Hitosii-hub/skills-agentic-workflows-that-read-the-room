@@ -1,7 +1,7 @@
 ---
 name: update-github-info
-description: Propose practical, sourced updates to the GitHub Info page for Mona to review.
-intent: Keep Mona's GitHub Info page current with practical, sourced updates from official GitHub Blog and Changelog content.
+description: Propose practical, sourced updates to the GitHub Info page from GitHub Blog, Changelog, and Awesome Copilot workflows for Mona to review.
+intent: Keep Mona's GitHub Info page current with practical, sourced updates from GitHub Blog, Changelog, and Awesome Copilot workflows.
 on:
   schedule: daily
   workflow_dispatch:
@@ -17,6 +17,7 @@ network:
     - copilot
     - github.blog
     - github.com
+    - awesome-copilot.github.com
 engine:
   id: copilot
   copilot-sdk: true
@@ -31,17 +32,17 @@ safe-outputs:
 
 # Update GitHub Info
 
-Read `notes/mona-notes.md` and `site/content/github-info.md`. Fetch both
-https://github.blog/latest/ and https://github.blog/changelog/ with `web-fetch`.
-If a required file or source cannot be read, report the task incomplete rather
-than guessing.
+Read `notes/mona-notes.md` and `site/content/github-info.md`. Fetch
+https://github.blog/latest/, https://github.blog/changelog/, and
+https://awesome-copilot.github.com/workflows/ with `web-fetch`. If a required
+file or source cannot be read, report the task incomplete rather than guessing.
 
-Select up to three recent, reliable items that provide practical GitHub guidance
-for developers. Add or refresh a `## Recent GitHub updates` section in
-`site/content/github-info.md`; preserve its existing themes and keep summaries
-short and practical. Link every update to its original GitHub Blog or Changelog
-source. Do not invent details or include an item that does not materially
-improve the page.
+Select up to three recent, reliable updates or useful workflows that provide
+practical GitHub guidance for developers. Add or refresh a
+`## Recent GitHub updates` section in `site/content/github-info.md`; preserve its
+existing themes and keep summaries short and practical. Link every update to
+its original GitHub Blog, Changelog, or Awesome Copilot workflow source. Do not
+invent details or include an item that does not materially improve the page.
 
 Create one non-draft pull request for Mona to review, summarizing the changes
 and linking the sources. The configured safe output is the only write path;
