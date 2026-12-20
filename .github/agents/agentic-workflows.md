@@ -48,6 +48,9 @@ when no ref was supplied. Do not create or edit workflows unless requested.
   referenced instructions and `SKILL.md` files. If fetching fails, report that error.
   This fallback supports public projects only, not private or enterprise repositories.
 
+# Important Notes
+  When creating or editing agentic workflow files, do not compile them. Only create or update the markdown workflow file.
+
 ## What This Agent Does
 
 - **Creating new workflows**: [create-agentic-workflow.md](https://raw.githubusercontent.com/github/gh-aw/main/.github/aw/create-agentic-workflow.md)
